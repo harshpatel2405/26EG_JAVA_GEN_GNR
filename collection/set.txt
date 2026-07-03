@@ -1,0 +1,144 @@
+
+What is hash?  what is hashcode?
+how the data is stored and processed using hash?
+what type of issues occurs while using hash.
+
+Set
+
+A Set is a Collection that stores unique elements only.
+
+Why do we need Set?
+
+Suppose you are storing student IDs:
+
+101
+102
+103
+101
+
+The duplicate 101 should not be stored.
+
+A Set automatically prevents duplicates.
+
+Applications
+Unique Usernames
+Email IDs
+Roll Numbers
+Product IDs
+Tags/Keywords
+Unique Visitors
+HashSet
+
+HashSet is an implementation of the Set interface.
+
+Characteristics
+No duplicate elements
+No ordering guarantee
+Very fast insertion and searching
+Allows one null
+When to use?
+
+Use HashSet when:
+
+Uniqueness is important
+Order does not matter
+Performance is important
+Applications
+Unique Email System
+abc@gmail.com
+xyz@gmail.com
+abc@gmail.com
+
+Duplicate email should not be added.
+
+Website Visitor Tracking
+
+Store unique visitor IDs.
+
+Unique Product Codes
+
+Prevent duplicate product IDs.
+
+TreeSet
+
+TreeSet is another implementation of Set.
+
+Characteristics
+No duplicate elements
+Elements are automatically sorted
+Slower than HashSet
+Does not allow null
+When to use?
+
+Use TreeSet when:
+
+Uniqueness is important
+Data must remain sorted
+Need highest/lowest values
+Applications
+Leaderboard
+95
+80
+99
+70
+
+Automatically becomes:
+
+70
+80
+95
+99
+Dictionary Words
+Mango
+Apple
+Banana
+
+Automatically becomes:
+
+Apple
+Banana
+Mango
+Employee IDs in Sorted Order
+
+Store and retrieve IDs in ascending order.
+
+Comparison
+Feature         	HashSet	            TreeSet
+Duplicate Elements	Not Allowed	        Not Allowed
+Order	            No Order	        Sorted Order
+Speed	            Faster	            Slower
+Null Values	        One Allowed	        Not Allowed
+Search	            Very Fast	        Fast
+Sorting         	No	                Yes
+Which One Should I Use?
+Use HashSet
+
+If you need:
+
+Unique Data
++
+Fast Performance
++
+No Sorting Required
+
+Examples:
+
+Emails
+Usernames
+Product Codes
+Unique Visitors
+
+Use TreeSet
+
+If you need:
+
+Unique Data
++
+Automatic Sorting
+
+Examples:
+
+Leaderboards
+Rankings
+Sorted Employee IDs
+Dictionary Words

@@ -1,0 +1,13 @@
+Exception Handling 
+------------------
+to overcome run time errors 
+
+error -> execution of the program is stopped
+
+Exception handling -- errors (proper output) -> then runs rest of the program 
+
+INbuilt exceptions 
+
+valueError 
+numberFormatException 
+IndexOutOfBoundException

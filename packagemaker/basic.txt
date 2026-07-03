@@ -1,0 +1,81 @@
+package 
+-------
+group of items related to each other
+it does not have any main method 
+
+2 types 
+1. in built packages (java.util, java.lang)
+java.util.Scanner;
+java.util.*;
+
+2. user defined packages
+
+hospital 
+    |
+    |-  package hospital
+    |-  warden
+            |- package hospital.warden;
+
+
+
+    |-
+    |-
+    |-
+garden 
+    |
+    |-
+    |-
+    |-
+    |-
+
+
+index.html   id="root"
+react page load -> content -> id -> root
+
+
+class management system 
+teacher 
+student 
+principal -> teacher + student
+attendance 
+marks 
+result -> marks + attendance 
+
+CMS.java 
+only one main method 
+
+
+153 -> 1^3 + 5^3 + 3^3 = 153
+--------------------------------------------------
+Requirements
+1. Create a package named:
+zoo
+--------------------------------------------------
+2. Inside the package create a class:
+Animal
+--------------------------------------------------
+3. Add the following data members:
+animalName
+animalType
+animalAge
+--------------------------------------------------
+4. Create a method:
+displayAnimal()
+This method should display:
+- Animal Name
+- Animal Type
+- Animal Age
+--------------------------------------------------
+5. Create another class:
+ZooMain
+This class should:
+- Import the package
+- Create object of Animal
+- Assign values
+- Call displayAnimal() method
+--------------------------------------------------
+Sample Output
+Animal Name : Lion
+Animal Type : Wild
+Animal Age : 5 Years
+

@@ -1,0 +1,59 @@
+collection 
+group of items 
+java.util 
+
+Inbuilt classes and interfaces 
+
+List 
+ArrayList 
+LinkedList
+
+set 
+hashset
+treeset
+
+map
+hashmap
+treemap
+
+stack 
+queue 
+
+Iterable
+   |
+Collection (Interface)
+   |
+------------------------------------------------
+|               |              |               |
+List           Set           Queue          Deque 
+
+map 
+
+
+iterators (which will be used to travserse in the collection elements )
+
+
+1. What is generics in Java ?
+2. Why it is needed ? 
+3. From which version of java Generics were introduced?
+4. Pros of using Generics
+
+*how does element gets stored in hashset* 
+
+
+sort()   
+        Collections.sort(al);
+        System.out.println(al);
+        
+reverse()
+shuffle()
+max()
+min()
+binarySearch()
+frequency()
+fill()
+replaceAll()
+swap()
+rotate()
+addAll()
+

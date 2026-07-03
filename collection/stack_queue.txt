@@ -1,0 +1,62 @@
+Stack<Integer> st = new Stack<>();
+
+Stack 
+-----
+push()
+pop()
+peek()
+search()
+isEmpty()
+size()
+clear()
+contains()
+iterator()
+
+
+Queue <Integer> qt = new LinkedList<>();
+
+Queue 
+-----
+offer()
+add()
+
+poll()
+remove()
+
+peek()
+element()
+
+contains()
+size()
+isEmpty()
+clear()
+
+iterator()
+
+
+
+Collections Algorithm
+---------------------
+sort()  (al is linked list)
+Collections.sort(al);
+System.out.println(al);
+
+
+reverse()
+shuffle()
+max()
+min()
+binarySearch()
+frequency()
+fill()
+replaceAll()
+swap()
+rotate()
+addAll()
+
+
+Stack 
+Stack is a data structure which has principle LIFO(Last in first out)
+
+Queue 
+Queue is a data structure which has principle FIFO(First in first out)

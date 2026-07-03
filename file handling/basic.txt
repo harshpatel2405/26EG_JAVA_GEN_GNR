@@ -1,0 +1,44 @@
+stream 
+------
+file 
+READER          WRITER
+BUFFEREWD READER BUFFERED WRITER
+INPUTSTREAM     OUTPUTSTREAM
+
+
+File
+Create , manage, delete file , meta data of file 
+
+fileWriter 
+adds character(text) into the file
+
+fileReader
+reads character from file 
+
+100 characters -
+file accessed -> character 1
+file accessed -> character 2
+file accessed -> character 3
+
+
+
+file accessed -> character 100
+
+file accessed 100 times -> slow 
+
+file -> data -> buffer memory -> output 
+speed fast 
+
+
+bufferedWriter - efficient Version
+bufferredReader - efficient version 
+
+fileinputstream
+fileOutputstream
+
+ObjectInputStrean 
+ObjectOutputStream
+
+INputStream -> bytes 
+FileWriter -> character
+BufferedWriter -> FileWriter

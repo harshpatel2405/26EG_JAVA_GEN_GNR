@@ -1,0 +1,11 @@
+Thread - a lightweight program / small unit of a program
+
+1 thread -> Main 
+
+1. Thread class
+2. Runnable Interface
+
+POV \
+Enemy 
+map move 
+scenario

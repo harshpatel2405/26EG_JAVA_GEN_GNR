@@ -1,0 +1,16 @@
+Map 
+---
+key - value pair
+key should be unique
+values may be duplicate
+used for fast searching (can search faster) based on keys
+
+
+
+hashmap and treemap
+
+Hashmap 
+fast insertion and fetching 
+no order of data entering matters 
+sorts the data by key 
+

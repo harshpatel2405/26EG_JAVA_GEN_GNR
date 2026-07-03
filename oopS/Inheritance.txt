@@ -1,0 +1,16 @@
+Inheritance 
+-----------
+accessing properties and behaviours of parent 
+
+reusability 
+
+extends 
+
+super()
+
+1. Single Inheritance   1 parent -> 1 child
+2. Multilevel Inheritance  1 parent -> 1 parent -> 1 child
+3. Hierarchical Inheritance  1 parent ->  2 child
+
+-- interface
+4. multiple Inheritance
